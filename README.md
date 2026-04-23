@@ -10,8 +10,8 @@ BrebeMan 한글 패치
 
 # Mod Versions History
 
-ver.2.0: BrebeMan v1.3 호환 대응, 서브 레벨 번역 수정, 폰트 문제 수정(by 빗소리P)
-ver.1.0: 패치 배포(by killterm)
+- ver.2.0: BrebeMan v1.3 호환 대응, 서브 레벨 번역 수정, 폰트 문제 수정(by 빗소리P)
+- ver.1.0: 패치 배포(by killterm)
 
 ----------------------
 
